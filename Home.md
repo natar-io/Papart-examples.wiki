@@ -9,7 +9,7 @@ Welcome to the Papart-examples wiki!
 - expliquer la qualité (pixel/mm, etc.)
 
 
-#Hardware
+#1. Hardware
 - Camera => See through
 - Camera + Depth Camera => See through + touch
 - Camera + Projector => SAR (Spatial Augmented Reality), Mapping (PaperScreen)
@@ -17,30 +17,32 @@ Welcome to the Papart-examples wiki!
 (exemple : jardin, maison ou Halloween)
 
 
-#Fonctionnalités
+#2. Fonctionnalités
 
-##Camera
+##A. Camera
  - tracking (3D) grâce à des marqueurs ou des formes naturelles
  - extraction de zone : animation et détection de couleurs
 
-##DepthCamera
+##B. DepthCamera
  - plan de la table (donne la hauteur d'un objet)
  - Touch2D (donne la liste de pointeurs 2D d'objets sur la table)
 
 ###Ce qu'on connait sur les objets Pointeur
+Ils correspondent à un objet perçu par les caméras (une main, une feuille, une boîte...)
 - Position vue par la DepthCam (en mm)
 - Nuage de points vus par la DepthCam (en mm)
 - Position dans le repère écran de la table (normalisé)
 - Position dans la feuille de papier (en mm)
-- Changement de repère : 
- - DepthCamera <=> VidéoProj (plein écran, déformé par la projection)
- - DepthCamera <=> Feuille de papier (limité au repère de la feuille, normalisé, déformation de la projection corrigée)
- - DepthCamera <=> Ecran
 - Position précédente
 - Identifiant
 - Objet
 
-#Types de rendus proposés
+On peut également procéder à des changements de repère : 
+ - DepthCamera <=> VidéoProj (plein écran, déformé par la projection)
+ - DepthCamera <=> Feuille de papier (limité au repère de la feuille, normalisé, déformation de la projection corrigée)
+ - DepthCamera <=> Ecran
+
+#3. Types de rendus proposés
 - See Through (apparaît à l'écran ce qui est filmé + les rajouts de l'appli)
 - Ecran Tactile (on projete une image déformée, qui prend tout l'espace disponible : classique)
 - Projector (l'affichage est renormalisé et la déformation est corrigée)
@@ -48,13 +50,13 @@ Welcome to the Papart-examples wiki!
  - DrawOnPaper : écran 2D, 210mm * 297mm => 420 * 600 pixels (soit 2 mm/pixel)
  - DrawAroundPaper : Mapping
 
-#Types de tracking (d'objets trackés)
+#4. Types de tracking (d'objets trackés)
 - marqueurs
 - images
 - position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune)
 
-#Exemples atomiques et détaillés - Démos
-##Camera
+#5. Exemples atomiques et détaillés - Démos
+##A. Camera
 - 1 feuille, 1 affichage
  - taille de fenêtre ?
 - 3 feuilles, 1 affichage : système solaire
@@ -69,19 +71,19 @@ Welcome to the Papart-examples wiki!
 - utilisation de sauvegardes inter appli
 - leap + aptitrack
 
-##Camera + DepthCamera
+##B. Camera + DepthCamera
 - exemple de GUI sur un PaperTouchScreen
 - exemple simple : feuille + touch (Boutons, Touch3D)
 - démo moteur physique : pong, pong + Box2D
 - extraction de zone + touch (lecture assistée : zoom, reconnaissance, TTS (Text-To-Speech), OCR (Optical Character Recognition), Pulse, reconnaissance d'images, etc., API Google Image ?)
 
-##Projection 2D
+##C. Projection 2D
 VidéoProj interactif : Halloween, démo Multitouch, jeu Multitouch 3 (celui qui est trop bien), Simulation de particules...
 Autres idées intéressantes :
 Theremin, Jouer des notes : PaperTouchScreen
 Graphophone : PaperScreen
 
-##Papart Hardware
+##D. Papart Hardware
 ###Mini-Exemples (inspirés de Caen) : 
  - capture de couleur + reprojeté (vernis)
  - 3 zones de dessin : BD en fresque
