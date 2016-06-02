@@ -1,25 +1,33 @@
 Welcome to the Papart-examples wiki!
 
-Hardware
+#TODO 
+- donner des exemples de hardware, ce que chaque appareil reçoit comme données et quelles sont les infos sortantes
+- indiquer ce que sont les PaperScreen et PaperTouchScreen
+- indiquer ce qu'on entend par 'Projection 2D, 3D' ou par 'Position 3D'...
+- indiquer ce que sont les marqueurs (image)3
+- Ecran : 2D VS VideoProj : 3D ?
+- expliquer la qualité (pixel/mm, etc.)
+
+
+#Hardware
 - Camera => See through
 - Camera + Depth Camera => See through + touch
-- Camera + Projector => Spatial Augmented Reality SAR, Mapping (PaperScreen)
+- Camera + Projector => SAR (Spatial Augmented Reality), Mapping (PaperScreen)
 - Camera + DepthCamera + Projector (Papart Hardware) => Grand écran tactile, Mapping interactif
+(exemple : jardin, maison ou Halloween)
 
-Ecran : 2D
-VideoProj : 3D
 
-Fonctionnalités
+#Fonctionnalités
 
-- Camera :
+##Camera
  - tracking (3D) grâce à des marqueurs ou des formes naturelles
  - extraction de zone : animation et détection de couleurs
 
-- DepthCamera : 
+##DepthCamera
  - plan de la table (donne la hauteur d'un objet)
  - Touch2D (donne la liste de pointeurs 2D d'objets sur la table)
 
-Ce qu'on connait sur les objets Pointeur :
+###Ce qu'on connait sur les objets Pointeur
 - Position vue par la DepthCam (en mm)
 - Nuage de points vus par la DepthCam (en mm)
 - Position dans le repère écran de la table (normalisé)
@@ -31,3 +39,60 @@ Ce qu'on connait sur les objets Pointeur :
 - Position précédente
 - Identifiant
 - Objet
+
+#Types de rendus proposés
+- See Through (apparaît à l'écran ce qui est filmé + les rajouts de l'appli)
+- Ecran Tactile (on projete une image déformée, qui prend tout l'espace disponible : classique)
+- Projector (l'affichage est renormalisé et la déformation est corrigée)
+- Debug : sans aucune camera, simule le touch + la cam
+ - DrawOnPaper : écran 2D, 210mm * 297mm => 420 * 600 pixels (soit 2 mm/pixel)
+ - DrawAroundPaper : Mapping
+
+#Types de tracking (d'objets trackés)
+- marqueurs
+- images
+- position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune)
+
+#Exemples atomiques et détaillés - Démos
+##Camera
+- 1 feuille, 1 affichage
+ - taille de fenêtre ?
+- 3 feuilles, 1 affichage : système solaire
+- deux types de rendus : 2 feuilles, 1 écran, 1 modèle 3D
+- rendu des différentes tailles : qualité de projetction (DrawAroundPaper), de feuille en fonction de la qualité en pixels/mm (DrawOnPaper)
+- extraction de zone : 1 feuille avec 1 zone de capture
+ - analyse de petites zones : détection de couleurs / formes
+ - analyse de grandes zones : détection de texte, dessins
+- utilitaire : photos de zones arbitraires, tracking d'image
+- interface GUI (Graphical User Interface)
+- sauvegarde et chargement d'une position 3D de feuille
+- utilisation de sauvegardes inter appli
+- leap + aptitrack
+
+##Camera + DepthCamera
+- exemple de GUI sur un PaperTouchScreen
+- exemple simple : feuille + touch (Boutons, Touch3D)
+- démo moteur physique : pong, pong + Box2D
+- extraction de zone + touch (lecture assistée : zoom, reconnaissance, TTS (Text-To-Speech), OCR (Optical Character Recognition), Pulse, reconnaissance d'images, etc., API Google Image ?)
+
+##Projection 2D
+VidéoProj interactif : Halloween, démo Multitouch, jeu Multitouch 3 (celui qui est trop bien), Simulation de particules...
+Autres idées intéressantes :
+Theremin, Jouer des notes : PaperTouchScreen
+Graphophone : PaperScreen
+
+##Papart Hardware
+###Mini-Exemples (inspirés de Caen) : 
+ - capture de couleur + reprojeté (vernis)
+ - 3 zones de dessin : BD en fresque
+
+###Animation 
+ - reprojeter l'image précédente
+ - faire des dessins partiels (image) : modifier seulement une partie d'un dessin
+ - dessin multi échelle (image) : rajout d'infos sur des bouts d'image agrandis
+ - transformer les images en vectoriel (cf imageMagique, Inkscape)
+
+###Mapping
+ - Planètes, Lego / Boite destinés à la projection, Modèles 3D imprimés = Objets Physiques
+ - Tuto Mapping en 3D (placer les 4 coins, créer l'objet 3D et l'imprimer, mapper l'objet réel)
+ - Teegi (poupée cérébrale)
