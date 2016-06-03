@@ -74,9 +74,9 @@ On peut également procéder à des changements de repère :
 
 CameraTest va dans Calibration, au lieu des exemples. 
 
-- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionProcessingRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionProcessingRendering)
+- Processing -- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionProcessingRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionProcessingRendering)
 
-- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionSeeThroughRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionSeeThroughRendering)
+- See Through -- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionSeeThroughRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionSeeThroughRendering)
 
  - analyse de petites zones : détection de couleurs / formes  --> [ColorDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ColorDetection)
 
