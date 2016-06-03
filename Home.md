@@ -56,6 +56,9 @@ On peut également procéder à des changements de repère :
 - position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune)
 
 #5. Exemples atomiques et détaillés - Démos
+
+Dans chaque type de rendus -> Faire un exemple de rendu manuel. 
+
 ##A. Camera
 - 1 feuille, 1 affichage --- PaperApp2D -> [SeeThroughOnePaper](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughOnePaper)
 - 3 feuilles, 1 affichage :  Solar system Example  -> [SolarSystem](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SolarSystem)
