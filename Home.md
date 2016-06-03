@@ -72,15 +72,24 @@ On peut également procéder à des changements de repère :
 
 ### Image Analysis Examples
 
-- extraction de zone : 1 feuille avec 1 zone de capture   --- 
+- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionProcessingRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionProcessingRendering)
+
+- extraction de zone : 1 feuille avec 1 zone de capture   --- Capture -> [ImageExtractionSeeThroughRendering](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageExtractionSeeThroughRendering)
+
+ - analyse de petites zones : détection de couleurs / formes  --> [ColorDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ColorDetection)
+
+- analyse de grandes zones : dessins  --> [StrokeDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/StrokeDetection)
+
+- utilitaire : photos de zones arbitraires pour tracking d'image. -- CaptureCustom -> [ExtractPlanarObjectForTracking](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ExtractPlanarObjectForTracking)
+
+- position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune) -- -> [FindPlanarObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/FindPlanarObjectLocation)
+-  -> [LoadKnownObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadKnownObjectLocation)
 
 
- - analyse de petites zones : détection de couleurs / formes
- - analyse de grandes zones : détection de texte, dessins
-- utilitaire : photos de zones arbitraires, tracking d'image
+### Intérgation avec autres bibliothèques 
+- leap + optitrack + Detection de texte
 - interface GUI (Graphical User Interface)
 
-- leap + aptitrack
 
 ##B. Camera + DepthCamera
 - exemple de GUI sur un PaperTouchScreen
