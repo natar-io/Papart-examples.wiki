@@ -57,18 +57,29 @@ On peut également procéder à des changements de repère :
 
 #5. Exemples atomiques et détaillés - Démos
 ##A. Camera
-- 1 feuille, 1 affichage
- - taille de fenêtre ?
-- 3 feuilles, 1 affichage : système solaire
-- deux types de rendus : 2 feuilles, 1 écran, 1 modèle 3D
-- rendu des différentes tailles : qualité de projetction (DrawAroundPaper), de feuille en fonction de la qualité en pixels/mm (DrawOnPaper)
-- extraction de zone : 1 feuille avec 1 zone de capture
+- 1 feuille, 1 affichage --- PaperApp2D -> [SeeThroughOnePaper](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughOnePaper)
+- 3 feuilles, 1 affichage :  Solar system Example  -> [SolarSystem](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SolarSystem)
+
+- sauvegarde et chargement d'une position 3D de feuille   -- to update [SaveLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SaveLocation)
+
+- utilisation de sauvegardes inter appli-- --> LoadExternalLocation [LoadExternalLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadExternalLocation)
+
+ - taille de fenêtre ? ---  -> [WindowSize](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/WindowSize)
+- rendu des différentes tailles : qualité de projetction (DrawAroundPaper), de feuille en fonction de la qualité en pixels/mm (DrawOnPaper)  -> [RenderingQuality](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/RenderingQuality)
+
+- deux types de rendus : 2 feuilles, 1 écran, 1 modèle 3D --- PaperApp3D   --> [SeeThroughWith3DObject](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughWith3DObject)
+
+
+### Image Analysis Examples
+
+- extraction de zone : 1 feuille avec 1 zone de capture   --- 
+
+
  - analyse de petites zones : détection de couleurs / formes
  - analyse de grandes zones : détection de texte, dessins
 - utilitaire : photos de zones arbitraires, tracking d'image
 - interface GUI (Graphical User Interface)
-- sauvegarde et chargement d'une position 3D de feuille
-- utilisation de sauvegardes inter appli
+
 - leap + aptitrack
 
 ##B. Camera + DepthCamera
