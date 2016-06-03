@@ -61,8 +61,8 @@ On peut également procéder à des changements de repère :
 - 3 feuilles, 1 affichage :  Solar system Example  -> [SolarSystem](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SolarSystem)
 
 - sauvegarde et chargement d'une position 3D de feuille   -- to update [SaveLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SaveLocation)
-
 - utilisation de sauvegardes inter appli-- --> LoadExternalLocation [LoadExternalLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadExternalLocation)
+- utilisation de tracking basé Image (et pas marqueur) -> [ImageBasedTracking](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageBasedTracking)
 
  - taille de fenêtre ? ---  -> [WindowSize](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/WindowSize)
 - rendu des différentes tailles : qualité de projetction (DrawAroundPaper), de feuille en fonction de la qualité en pixels/mm (DrawOnPaper)  -> [RenderingQuality](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/RenderingQuality)
@@ -98,6 +98,7 @@ CameraTest va dans Calibration, au lieu des exemples.
 - exemple simple : feuille + touch (zone réactive) [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
 - Touch3D [HoveringTouch](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/HoveringTouch)
 - affichage de nuage de points [DepthVisualization](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
+- Changer le plan de référence (nouvelle fonctionnalité)  [AutomaticPlaneDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
 
 - Démo Pong [Pong](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/Pong)
 - Démo Theremin
