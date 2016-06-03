@@ -91,19 +91,26 @@ CameraTest va dans Calibration, au lieu des exemples.
 ### Intérgation avec autres bibliothèques 
 - leap + optitrack + Detection de texte
 - interface GUI (Graphical User Interface)
-
+- Graphophone
 
 ##B. Camera + DepthCamera
-- exemple de GUI sur un PaperTouchScreen
-- exemple simple : feuille + touch (Boutons, Touch3D)
-- démo moteur physique : pong, pong + Box2D
+
+- exemple simple : feuille + touch (zone réactive) [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
+- Touch3D [HoveringTouch](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/HoveringTouch)
+- affichage de nuage de points [DepthVisualization](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
+
+- Démo Pong [Pong](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/Pong)
+- Démo Theremin
+- Jouer des notes : PaperTouchScreen
+
+### Intégration avec autres bibliothèques
+- Skatolo pour le GUI (bouttons). 
+- Démo Pong avec JBox2D. 
 - extraction de zone + touch (lecture assistée : zoom, reconnaissance, TTS (Text-To-Speech), OCR (Optical Character Recognition), Pulse, reconnaissance d'images, etc., API Google Image ?)
 
 ##C. Projection 2D
 VidéoProj interactif : Halloween, démo Multitouch, jeu Multitouch 3 (celui qui est trop bien), Simulation de particules...
-Autres idées intéressantes :
-Theremin, Jouer des notes : PaperTouchScreen
-Graphophone : PaperScreen
+
 
 ##D. Papart Hardware
 ###Mini-Exemples (inspirés de Caen) : 
