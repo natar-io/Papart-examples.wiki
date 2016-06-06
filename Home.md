@@ -72,6 +72,10 @@ Dans chaque type de rendus -> Faire un exemple de rendu manuel.
 
 - deux types de rendus : 2 feuilles, 1 écran, 1 modèle 3D --- PaperApp3D   --> [SeeThroughWith3DObject](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughWith3DObject)
 
+- utilitaire : photos de zones arbitraires pour tracking d'image. -- CaptureCustom -> [ExtractPlanarObjectForTracking](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ExtractPlanarObjectForTracking)
+
+- position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune) -- -> [FindPlanarObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/FindPlanarObjectLocation)
+- chargement de position manuelle des marqueurs -> [LoadKnownObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadKnownObjectLocation)
 
 ### Image Analysis Examples
 
@@ -85,10 +89,7 @@ CameraTest va dans Calibration, au lieu des exemples.
 
 - analyse de grandes zones : dessins  --> [StrokeDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/StrokeDetection)
 
-- utilitaire : photos de zones arbitraires pour tracking d'image. -- CaptureCustom -> [ExtractPlanarObjectForTracking](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ExtractPlanarObjectForTracking)
 
-- position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune) -- -> [FindPlanarObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/FindPlanarObjectLocation)
-- chargement de position manuelle des marqueurs -> [LoadKnownObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadKnownObjectLocation)
 
 
 ### Intérgation avec autres bibliothèques 
