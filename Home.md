@@ -67,7 +67,7 @@ Dans chaque type de rendus -> Faire un exemple de rendu manuel.
 - utilisation de sauvegardes inter appli-- --> LoadExternalLocation [LoadExternalLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadExternalLocation)
 - utilisation de tracking basé Image (et pas marqueur) -> [ImageBasedTracking](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/ImageBasedTracking)
 
- - taille de fenêtre ? ---  -> [WindowSize](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/WindowSize)
+- Pas Utile -- taille de fenêtre ? ---
 - rendu des différentes tailles : qualité de projetction (DrawAroundPaper), de feuille en fonction de la qualité en pixels/mm (DrawOnPaper)  -> [RenderingQuality](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/RenderingQuality)
 
 - deux types de rendus : 2 feuilles, 1 écran, 1 modèle 3D --- PaperApp3D   --> [SeeThroughWith3DObject](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughWith3DObject)
