@@ -61,7 +61,7 @@ Dans chaque type de rendus -> Faire un exemple de rendu manuel.
 
 ##A. Camera
 - 1 feuille, 1 affichage --- PaperApp2D -> [SeeThroughOnePaper](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughOnePaper)
-- 3 feuilles, 1 affichage :  Solar system Example  -> [SolarSystem](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SolarSystem)
+- 3 feuilles, 1 affichage :  Solar system Example  -> [SolarSystem](https://github.com/potioc/Papart-examples/tree/master/apps/SolarSystem)
 
 - sauvegarde et chargement d'une position 3D de feuille   -- to update [SaveLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SaveLocation)
 - utilisation de sauvegardes inter appli-- --> LoadExternalLocation [LoadExternalLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadExternalLocation)
