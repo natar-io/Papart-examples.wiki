@@ -92,7 +92,7 @@ CameraTest va dans Calibration, au lieu des exemples.
 - analyse de grandes zones : dessins  --> [StrokeDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/StrokeDetection)
 
 
-### Intérgation avec autres bibliothèques 
+### Intégration avec autres bibliothèques 
 - leap + optitrack + Detection de texte
 - Leap motion  [LeapMotionExample](https://github.com/potioc/Papart-examples/tree/master/apps/LeapMotionExample)
 - interface GUI (Graphical User Interface)  [SeeThroughGUI](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughGUI)
