@@ -78,6 +78,7 @@ Dans chaque type de rendus -> Faire un exemple de rendu manuel.
 
 - position manuelle des marqueurs (4 marqueurs en postés à des coins déifinissant une taille commune) -- -> [FindPlanarObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/FindPlanarObjectLocation)
 - chargement de position manuelle des marqueurs -> [LoadKnownObjectLocation](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/LoadKnownObjectLocation) **à reprendre depuis LoadExternalLocation**
+
 - exemple d'interface avec angles draggables définissant la position manuelle des marqueurs -> [GuiCorners](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/GuiCorners)
 
 ### Image Analysis Examples
