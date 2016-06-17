@@ -93,6 +93,7 @@ CameraTest va dans Calibration, au lieu des exemples.
 
 - analyse de grandes zones : dessins  --> [StrokeDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/StrokeDetection)
 
++ programme de calibration de caméra. 
 
 ### Intégration avec autres bibliothèques 
 - leap + optitrack + Detection de texte
@@ -102,7 +103,7 @@ CameraTest va dans Calibration, au lieu des exemples.
 
 ##B. Camera + DepthCamera
 
-- exemple simple : feuille + touch (zone réactive) [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
+- exemple simple : feuille + touch (zone réactive) TouchAR -> [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
 - Touch3D [HoveringTouch](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/HoveringTouch)
 - affichage de nuage de points [DepthVisualization](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
 - Changer le plan de référence (nouvelle fonctionnalité)  [AutomaticPlaneDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
@@ -118,12 +119,13 @@ CameraTest va dans Calibration, au lieu des exemples.
 
 ##C. Projection 2D
 VidéoProj interactif : Halloween, démo Multitouch, jeu Multitouch 3 (celui qui est trop bien), Simulation de particules...
-
++ programme de calibration de vidéoprojecteur !
 
 ##D. Papart Hardware
 ###Mini-Exemples (inspirés de Caen) : 
  - capture de couleur + reprojeté (vernis)
  - 3 zones de dessin : BD en fresque
+- Démo Lapin. 
 
 ###Animation 
  - reprojeter l'image précédente
