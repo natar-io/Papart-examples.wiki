@@ -31,7 +31,6 @@
 
 - mindmapping, déplacer, organiser ses idées sur papier
 
-
 #Thématiques
 - jouer
 - créer
