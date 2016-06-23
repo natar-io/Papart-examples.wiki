@@ -103,10 +103,13 @@ CameraTest va dans Calibration, au lieu des exemples.
 
 ##B. Camera + DepthCamera
 
-- exemple simple : feuille + touch (zone réactive) TouchAR -> [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
-- Touch3D [HoveringTouch](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/HoveringTouch)
+- exemple simple : feuille + touch (zone réactive)  -> [TouchScreenExample](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreenExample)
+- Nuage de points pour les Touch [TouchPointCloud](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchPointCloud)
 - affichage de nuage de points [DepthVisualization](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
-- Changer le plan de référence (nouvelle fonctionnalité)  [AutomaticPlaneDetection](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/DepthVisualization)
+- Changer le plan de référence (nouvelle fonctionnalité)  [PlaneSetCalibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/PlaneSetCalibration)
+- Afficher l'image de profondeur colorée  [AlignedDepth](https://github.com/potioc/Papart-examples/tree/master/papart-examples/AlignedDepth)
+- Exemple de GUI [KinectWithGUI](https://github.com/potioc/Papart-examples/tree/master/papart-examples/KinectWithGUI)  (à approfondir)
+
 
 - Démo Pong [Pong](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/Pong)
 - Démo Theremin
