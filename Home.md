@@ -135,6 +135,7 @@ VidéoProj interactif : Halloween, démo Multitouch, jeu Multitouch 3 (celui qui
  - capture de couleur + reprojeté (vernis)
  - 3 zones de dessin : BD en fresque
 - Démo Lapin. 
+- Démo mapping.
 
 ###Animation 
  - reprojeter l'image précédente
