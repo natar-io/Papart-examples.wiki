@@ -1,18 +1,12 @@
 The following describes what kind of applications you can build depending on the hardware components you have.
 
-- **Camera** => See through application
+- **Camera** => See through application  [here](https://github.com/potioc/Papart-examples/wiki/Hardware#a-camera)
 
-- **Camera + Depth Camera** => Same as before, but touch and tactile interactions can be used (on a wall, floor, table...)
+- **Camera + Depth Camera** => Same as before, but touch and tactile interactions can be used (on a wall, floor, table...)  [here](https://github.com/potioc/Papart-examples/wiki/Hardware#b-camera--depthcamera)
 
-  go [here](https://github.com/potioc/Papart-examples/wiki/Hardware#a-camera)
+- **Camera + Projector** => Applications using SAR (Spatial Augmented Reality) or Mapping (PaperScreen) are built  [here](https://github.com/potioc/Papart-examples/wiki/Hardware#c-projection-2d )
 
-- **Camera + Projector** => Applications using SAR (Spatial Augmented Reality) or Mapping (PaperScreen) are built here
-
-  go [there](https://github.com/potioc/Papart-examples/wiki/Hardware#b-camera--depthcamera)
-
-- Camera + DepthCamera + Projector = **Classic Papart Hardware** => Huge tactile screen, interactive mapping, computer human interactions
-https://github.com/potioc/Papart-examples/wiki/Hardware#c-projection-2d
-  check [here](https://github.com/potioc/Papart-examples/wiki/Hardware#d-papart-hardware)
+- Camera + DepthCamera + Projector = **Classic Papart Hardware** => Huge tactile screen, interactive mapping, computer human interactions  [here](https://github.com/potioc/Papart-examples/wiki/Hardware#d-papart-hardware)
 
 ##A. Camera
 - 1 feuille, 1 affichage --- PaperApp2D -> [SeeThroughOnePaper](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughOnePaper)
