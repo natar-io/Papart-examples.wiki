@@ -10,7 +10,7 @@ Welcome to the Papart-examples wiki!
 
 
 #1. Hardware
-Check [here]() to see what applications you can create depending on the physical components you have (camera, projector...).
+Check [here](https://github.com/potioc/Papart-examples/wiki/Hardware) to see what applications you can create depending on the physical components you have (camera, projector...).
 
 #2. Fonctionnalités
 
