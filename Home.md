@@ -10,12 +10,7 @@ Welcome to the Papart-examples wiki!
 
 
 #1. Hardware
-- Camera => See through
-- Camera + Depth Camera => See through + touch
-- Camera + Projector => SAR (Spatial Augmented Reality), Mapping (PaperScreen)
-- Camera + DepthCamera + Projector (Papart Hardware) => Grand écran tactile, Mapping interactif
-(exemple : jardin, maison ou Halloween)
-
+Check [here]() to see what applications you can create depending on the physical components you have (camera, projector...).
 
 #2. Fonctionnalités
 
