@@ -8,7 +8,7 @@ The following describes what kind of applications you can build depending on the
 
 - **Camera + Projector** => Applications using SAR (Spatial Augmented Reality) or Mapping (PaperScreen) are built here
 
-  go [there]()
+  go [there](https://github.com/potioc/Papart-examples/wiki/Hardware#b-camera--depthcamera)
 
 - Camera + DepthCamera + Projector = **Classic Papart Hardware** => Huge tactile screen, interactive mapping, computer human interactions
 
