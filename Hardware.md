@@ -4,7 +4,7 @@ The following describes what kind of applications you can build depending on the
 
 - **Camera + Depth Camera** => Same as before, but touch and tactile interactions can be used (on a wall, floor, table...)
 
-  go [here]()
+  go [here](https://github.com/potioc/Papart-examples/wiki/Hardware#a-camera)
 
 - **Camera + Projector** => Applications using SAR (Spatial Augmented Reality) or Mapping (PaperScreen) are built here
 
