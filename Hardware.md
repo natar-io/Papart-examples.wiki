@@ -1,5 +1,3 @@
-#Hardware
-
 The following describes what kind of applications you can build depending on the hardware components you have.
 
 - Camera => See through application
