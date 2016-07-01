@@ -11,8 +11,8 @@ The following describes what kind of applications you can build depending on the
   go [there](https://github.com/potioc/Papart-examples/wiki/Hardware#b-camera--depthcamera)
 
 - Camera + DepthCamera + Projector = **Classic Papart Hardware** => Huge tactile screen, interactive mapping, computer human interactions
-
-  check [here]()
+https://github.com/potioc/Papart-examples/wiki/Hardware#c-projection-2d
+  check [here](https://github.com/potioc/Papart-examples/wiki/Hardware#d-papart-hardware)
 
 ##A. Camera
 - 1 feuille, 1 affichage --- PaperApp2D -> [SeeThroughOnePaper](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Camera/SeeThroughOnePaper)
