@@ -1,5 +1,71 @@
 # Linux guide. 
 
+## Hardware requirements
+
+In this guide we use specific hardware: 
+
+- Microsoft Kinect Xbox 360.
+- Sony Playstation Eye. 
+- ASUS B1MR
+
+We guess that you have linux installed, a recent computer with graphics driver working. 
+
+## Hardware installation
+
+The webcam should be working out of the box, and the projector is a screen and it should
+also be working directly. 
+
+You must **test your camera**: to do this you can use `VLC` or `guvcview`. 
+
+```
+$ vlc v4l2:///dev/video0
+or 
+$ guvcview --device=/dev/video0 --resolution=640x480
+```
+
+The kinect must be installed following the official [openKinect guide](https://openkinect.org/wiki/Getting_Started). 
+If you are on ubuntu or arch linux it is available through the package system: 
+
+```
+$ sudo apt-get install freenect   # on Debian / Ubuntu 
+ or 
+$ sudo yaourt -S aur/libfreenect  # On Arch / Manjaro
+``` 
+
+Then **test your kinect**: 
+```
+$ freenect-glview 
+```
+http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-14-56.tgz
+
+## Processing installation
+
+Download our custom Processing version [here](https://github.com/poqudrof/processing/releases/tag/3.1.1-mri) : [direct link](https://github.com/poqudrof/processing/releases/download/3.1.1-mri/linux64.zip). 
+
+Install processing, to do so just unpack the archive to your home folder. We assume processing is installed here: `~/processing`. 
+
+Test Processing: 
+
+```
+$ ~/processing/processing
+``` 
+
+## Libraries installation
+
+Launch Processing, in the menu `Sketch`  select import Library and install these libraries: 
+
+* PeasyCam
+* Video
+
+In addition to these libraries you must install [manually](https://github.com/processing/processing/wiki/How-to-Install-a-Contributed-Library): 
+
+* OpenCV: [linux.zip]()
+* [Utility-libraries.zip](http://jiii.fr/papart/libraries/libraries.zip), which includes: [toxiclibs](http://toxiclibs.org/), [skatolo](https://github.com/poqudrof/Skatolo), [guiModes](https://github.com/poqudrof/guiModes), [reflections](https://github.com/ronmamo/reflections), [ProcessingTUIO](https://github.com/poqudrof/ProcessingTUIO). 
+* [PapARt.tgz](http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-17-18.tgz)
+
+
+
+
 
 # Windows 
 # MacOS
