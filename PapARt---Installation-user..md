@@ -59,7 +59,7 @@ Launch Processing, in the menu `Sketch`  select import Library and install these
 
 In addition to these libraries you must install [manually](https://github.com/processing/processing/wiki/How-to-Install-a-Contributed-Library): 
 
-* OpenCV: [linux.zip]()
+* OpenCV: [linux.zip](http://jiii.fr/papart/libraries/javacv-linux-x86_64.zip)
 * [Utility-libraries.zip](http://jiii.fr/papart/libraries/libraries.zip), which includes: [toxiclibs](http://toxiclibs.org/), [skatolo](https://github.com/poqudrof/Skatolo), [guiModes](https://github.com/poqudrof/guiModes), [reflections](https://github.com/ronmamo/reflections), [ProcessingTUIO](https://github.com/poqudrof/ProcessingTUIO). 
 * [PapARt.tgz](http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-17-18.tgz)
 
