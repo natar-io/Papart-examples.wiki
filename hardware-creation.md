@@ -18,3 +18,4 @@ You can select your depth camera in `calibration/PCConfiguration`.
 ### Projector
 
 All projectors are supported, however your projection needs to be calibrated with [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
