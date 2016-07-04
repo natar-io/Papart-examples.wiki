@@ -10,6 +10,8 @@ In this guide we use specific hardware:
 
 We guess that you have linux installed, a recent computer with graphics driver working. 
 
+If you don't have this specific hardware, you can do all the steps and then follow the [hardware creation] page. 
+
 ## Hardware installation
 
 The webcam should be working out of the box, and the projector is a screen and it should
