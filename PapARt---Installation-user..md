@@ -36,7 +36,6 @@ Then **test your kinect**:
 ```
 $ freenect-glview 
 ```
-http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-14-56.tgz
 
 ## Processing installation
 
@@ -61,11 +60,20 @@ In addition to these libraries you must install [manually](https://github.com/pr
 
 * OpenCV: [linux.zip](http://jiii.fr/papart/libraries/javacv-linux-x86_64.zip)
 * [Utility-libraries.zip](http://jiii.fr/papart/libraries/libraries.zip), which includes: [toxiclibs](http://toxiclibs.org/), [skatolo](https://github.com/poqudrof/Skatolo), [guiModes](https://github.com/poqudrof/guiModes), [reflections](https://github.com/ronmamo/reflections), [ProcessingTUIO](https://github.com/poqudrof/ProcessingTUIO). 
-* [PapARt.tgz](http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-17-18.tgz)
+* [PapARt.tgz](http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-17-51.tgz)
 
+## Testing
 
+Start processing, and select: File -> Examples. In the pop-up window, go to:  `Contributed Libraries/PapARt/papart-examples/SeeThroughOnePaper` and run the sketch. 
 
+If you have the correct hardware and followed the previous steps without errors you can try all of the examples 
+and apps. They are listed in this [dedicated github repository](https://github.com/potioc/Papart-examples).  
 
 
 # Windows 
+
+Not supported in this tutorial. 
+
 # MacOS
+
+Not supported in this tutorial. 
