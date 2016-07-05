@@ -37,5 +37,5 @@ cd ..
 sh createRedist.sh
 ```
 
-When it is finished you have a `PapARt.tgz` file in your repository similar to the ones found on [the outpout of che ci](http://jiii.fr/papart/libraries/papart/). If anything failed, please file an issue here, 
+When it is finished you have a `PapARt.tgz` file in your repository similar to the ones found on the [outpout of the ci](http://jiii.fr/papart/libraries/papart/). If anything failed, please file an issue here, 
 or directly by email. 
