@@ -8,6 +8,10 @@ The camera set here is the one tracking markers and images. You could use the Ki
 however it is not recommended. The resolution used by the camera comes from the `calibration`.
 You can set your camera in `calibration/PCConfiguration`. 
 
+### Screenshot of PCConfiguration
+![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
+
+
 #### Set up your camera: 
 
 ##### Linux
@@ -53,6 +57,4 @@ Press the `Load Calibration` button and select your projector, which will be in 
 After setting your hardware, there are a few steps to get the system working. You can do different calibrations
 depending on your hardware, they are listed on the [[calibration]] page. 
 
-### Screenshot
-![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
 
