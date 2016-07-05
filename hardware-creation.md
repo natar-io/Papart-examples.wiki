@@ -1,6 +1,6 @@
 ## Create your own PapARt Hardware
 
-**If you have a PapARt hardware, it is already set up. **
+**If you have a PapARt hardware, it is already set up.**
 
 ### Camera
 
