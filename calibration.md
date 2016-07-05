@@ -20,4 +20,22 @@ No specific calibration to do here, be sure to use the proper calibration file t
 The calibration sets a 3D Plane and a 3D zone to track fingers and objects. 
 You must use the [PlaneSetCalibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/PlaneSetCalibration) example to create them. 
 
-If you use a screen (physical or projected) you can set the corners 
+### TouchScreen example. 
+
+
+### TouchProjection example. 
+
+## ProCamKinect
+
+Launch the [TouchAR](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect/TouchAR) example and then press `c` to start the calibration process. Your screen will go black, and the projector will show 
+only its four corners. 
+
+#### Screenshot here
+
+### 1. Set the corners of the projection
+
+### 2. Place the calibration board. 
+
+### 3. Take 3 ~ 6 poses. 
+
+### 4. Test your calibration
