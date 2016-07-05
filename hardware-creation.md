@@ -45,3 +45,6 @@ All projectors are supported, however your projection needs to be calibrated wit
 Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
 
 Press the `Load Calibration` button and select your projector, which will be in `saved/projection-xxx.yaml`. 
+
+### Screenshot
+![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
