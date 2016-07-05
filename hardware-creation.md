@@ -1,5 +1,7 @@
 ## Create your own PapARt Hardware
 
+**If you have a PapARt hardware, it is already set up. **
+
 ### Camera
 
 The camera set here is the one tracking markers and images. You could use the Kinect camera, 
