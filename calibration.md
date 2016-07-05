@@ -9,7 +9,7 @@ This guide is sorted by hardware, just like the examples.
 * Camera: any webcam. 
 * Depth Camera: a Kinect xbox360. 
 * Projection2D: a Kinect and a projector or a screen. 
-* ProCamKinect: a camera, a Kinect and projector, all of the are calibrated and set with the [[hardware-creation]] guide. **If you have a PapARt hardware, it is already set up.**
+* ProCamKinect: a camera, a Kinect and projector, all of the are calibrated and set with the [[hardware configuration]] guide. **If you have a PapARt hardware, it is already set up.**
 
 ## Camera
 
