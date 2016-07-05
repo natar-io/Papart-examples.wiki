@@ -2,11 +2,32 @@
 
 ### Camera
 
-All projectors are supported, however your projection needs to be calibrated with [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+The camera set here is the one tracking markers and images. You could use the Kinect camera, 
+however it is not recommended. The resolution used by the camera comes from the `calibration`.
+You can set your camera in `calibration/PCConfiguration`. 
 
-You can set your camera in `calibration/PCConfiguration` 
+#### Set up your camera: 
 
-(TODO: guide here)
+##### Linux
+* OpenCV: camera number. If the camera is located at `/dev/video0`, it will be camera `0`.
+* Processing: camera name. If the camera is located at `/dev/video0`, it will be camera `/dev/video0`.
+* OpenKinect, FlyCapture, Kinect2*: camera number. If only one camera is plugged it should be `0`.
+
+##### Windows
+
+Same as Linux, except for Processing mode, you must get the name from: 
+
+```
+Processing -> File -> Examples -> Contributed Libraries -> Video -> Capture -> GettingStartedCapture.  
+```
+Then copy manually the exact name, copy and paste is not working. 
+
+#### Set the calibration
+
+Press the `load calibration` button and select the calibration you want to use. It should be in `saved/camera-XXX.yaml`. You can create your own camera calibrations using [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+
+Test your camera with the `Test the camera` button. 
+
 
 ### Depth Camera
 
@@ -15,7 +36,12 @@ You can select your depth camera in `calibration/PCConfiguration`.
 * The Kinect xbox360 is working.
 * Partial support of Kinect Xbox One.  thanks to [Jfrey](https://github.com/jfrey-xx/libfreenect2)
 
+Please select the Kinect360, if only one is plugged set the number to `0`. We consider all the Kinect to 
+be the same, so there is no button to load the calibration. 
+
 ### Projector
 
 All projectors are supported, however your projection needs to be calibrated with [ProCamCalib](https://github.com/bytedeco/procamcalib). 
 Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
+
+Press the `Load Calibration` button and select your projector, which will be in `saved/projection-xxx.yaml`. 
