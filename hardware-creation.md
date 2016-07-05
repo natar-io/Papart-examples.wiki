@@ -46,5 +46,11 @@ Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
 
 Press the `Load Calibration` button and select your projector, which will be in `saved/projection-xxx.yaml`. 
 
+### Calibration
+
+After setting your hardware, there are a few steps to get the system working. You can do different calibrations
+depending on your hardware, they are listed on the [[calibration]] page. 
+
 ### Screenshot
 ![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
+
