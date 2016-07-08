@@ -15,10 +15,8 @@ If you don't have this specific hardware, you can do all the steps and then foll
 ## Hardware installation
 First of all, you have to check if every component is working properly.
 
-The webcam should be working out of the box, and the projector is a screen and it should also be instantly working. 
-
 ###Camera
-You must **test your camera**: to do this you can use `VLC` or `guvcview`. 
+The webcam should be working out of the box. Once it is properly plugged in, you must **test your camera**: to do this you can use `VLC` or `guvcview`. 
 
 ```
 $ vlc v4l2:///dev/video0
@@ -40,6 +38,7 @@ Then **test your kinect**:
 $ freenect-glview 
 ```
 ###Projector
+The projector is a screen and it should also be instantly working.
 Start your projector to check if it's working properly. There should be a blank imaged projected.
 
 ## Processing installation
