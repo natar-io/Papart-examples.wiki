@@ -1,9 +1,9 @@
 # [Home](https://github.com/potioc/Papart-examples/wiki)
 
 # Installation Guide
-- [Papart Installation](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
-- [Hardware Configuration](https://github.com/potioc/Papart-examples/wiki/hardware-configuration)
-- [Calibration](https://github.com/potioc/Papart-examples/wiki/calibration)
+- Step 1: [Papart Installation](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
+- Step 2: [Hardware Configuration](https://github.com/potioc/Papart-examples/wiki/hardware-configuration)
+- Step 3: [Calibration](https://github.com/potioc/Papart-examples/wiki/calibration)
 
 # [Examples](https://github.com/potioc/Papart-examples/wiki/Hardware)
 
