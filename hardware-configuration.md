@@ -9,7 +9,7 @@ Go back to [step 1](https://github.com/potioc/Papart-examples/wiki/PapARt-instal
 
 The camera set here is the one tracking markers and images. You could use the Kinect camera, 
 however it is not recommended. The resolution used by the camera comes from the `calibration`.
-You can set your camera in `calibration/PCConfiguration`. 
+To set your camera, launch the sketch: `ContributedLibraries/Papart/calib/PCConfiguration`. 
 
 ### Screenshot of PCConfiguration
 ![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
