@@ -1,3 +1,4 @@
+#Step2: Hardware Configuration
 ## Create your own PapARt Hardware
 If you are here, you have successfully tested each component of your PapART machine!
 
