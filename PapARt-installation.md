@@ -39,7 +39,7 @@ $ freenect-glview
 ```
 ###Projector
 The projector is a screen and it should also be instantly working.
-Start your projector to check if it's working properly. There should be a blank imaged projected.
+Start your projector to check if it's working properly. It is correctly set if you can see your screen for example.
 
 ## Processing installation
 
@@ -67,11 +67,13 @@ In addition to these libraries you must install [manually](https://github.com/pr
 
 ## Testing
 
-Start processing, and select: File -> Examples. In the pop-up window, go to:  `Contributed Libraries/PapARt/papart-examples/SeeThroughOnePaper` and run the sketch. 
+Start processing, and select: File -> Examples. In the pop-up window, go to:  `Contributed Libraries/PapARt/papart-examples/Camera/SeeThroughOnePaper` and run the sketch. 
 
 If you have the correct hardware and followed the previous steps without errors you can try all of the examples 
 and apps. They are listed in this [dedicated github repository](https://github.com/potioc/Papart-examples).  
 
+## Next
+Go [here](https://github.com/potioc/Papart-examples/wiki/hardware-configuration) to configure your hardware!
 
 # Windows 
 
