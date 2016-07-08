@@ -73,7 +73,7 @@ If you have the correct hardware and followed the previous steps without errors 
 and apps. They are listed in this [dedicated github repository](https://github.com/potioc/Papart-examples).  
 
 ## Next
-Go [here](https://github.com/potioc/Papart-examples/wiki/hardware-configuration) to configure your hardware!
+Go to [step 2](https://github.com/potioc/Papart-examples/wiki/hardware-configuration) to configure your hardware!
 
 # Windows 
 
