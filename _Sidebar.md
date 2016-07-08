@@ -1,6 +1,11 @@
 # [Home](https://github.com/potioc/Papart-examples/wiki)
 
-# [Hardware](https://github.com/potioc/Papart-examples/wiki/Hardware)
+# Installation Guide
+- [Papart Installation](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
+- [Hardware Configuration](https://github.com/potioc/Papart-examples/wiki/hardware-configuration)
+- [Calibration](https://github.com/potioc/Papart-examples/wiki/calibration)
+
+# [Examples](https://github.com/potioc/Papart-examples/wiki/Hardware)
 
 - [Camera](https://github.com/potioc/Papart-examples/wiki/Hardware#a-camera)
 - [Camera + Depth Camera](https://github.com/potioc/Papart-examples/wiki/Hardware#b-camera--depthcamera)
