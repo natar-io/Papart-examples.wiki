@@ -1,6 +1,6 @@
 #Step 2: Hardware Configuration
 ## Create your own PapARt Hardware
-If you are here, you have successfully tested each component of your PapART machine!
+If you are here, you have successfully tested each component of your PapART machine and installed the libraries!
 
 **If you have a PapARt hardware, it is already set up**: go to [step 3](https://github.com/potioc/Papart-examples/wiki/calibration) to calibrate your PapART machine!
 
