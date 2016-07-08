@@ -55,8 +55,7 @@ $ ~/processing/processing
 
 ## Libraries installation
 
-Launch Processing, in the menu `Sketch`  select import Library and install these libraries: 
-
+Launch Processing, in the menu `Sketch`  select **import library** > **add library...** and install these libraries: 
 * PeasyCam
 * Video
 
