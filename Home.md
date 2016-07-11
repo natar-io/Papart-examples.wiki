@@ -1,5 +1,9 @@
 Welcome to the Papart-examples wiki!
 
+How to install and launch the PapARt hardware? [go here!](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
+
+Want to see more examples and possibilities? [go there!](https://github.com/potioc/Papart-examples)
+
 #TODO 
 - donner des exemples de hardware, ce que chaque appareil reçoit comme données et quelles sont les infos sortantes
 - indiquer ce que sont les PaperScreen et PaperTouchScreen
