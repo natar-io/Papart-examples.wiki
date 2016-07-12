@@ -32,6 +32,7 @@ If you are on ubuntu or arch linux it is available through the package system:
 $ sudo apt-get install freenect   # on Debian / Ubuntu 
  or 
 $ sudo yaourt -S aur/libfreenect  # On Arch / Manjaro
+ or yaourt libfreenect # and pick package #2
 ``` 
 
 Then **test your kinect**: 
