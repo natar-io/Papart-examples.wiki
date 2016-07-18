@@ -55,9 +55,9 @@ You will have to print the file `sketchbook/libraries/PapARt/data/procamcalib/bo
 Launch ProCamCalib.
 Go to `Settings > Load...` and load the file `sketchbook/libraries/PapARt/data/procamcalib/settings.pcc`.
 
-Click on `projector` in the left panel ; change quantity to 0 (as we just want to calibrate the camera) and press `enter` to save.
+Click on `projector` in the left panel ; on the right change quantity to 0 (as we just want to calibrate the camera) and press `enter` to save.
 
-In the left panel, go to `Cameras > CameraX` where X is the number of your camera. Select `OpenCV` as a `FrameGrabber`.
+In the left panel, go to `Cameras > CameraX` where X is the number of your camera. In the right panel select `OpenCV` as a `FrameGrabber`.
 
 
 #### Using an existing Camera Calibration
