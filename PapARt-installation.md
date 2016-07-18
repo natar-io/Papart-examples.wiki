@@ -24,6 +24,8 @@ $ vlc v4l2:///dev/video0
 or 
 $ guvcview --device=/dev/video0 --resolution=640x480
 ```
+The camera is working properly if the image is clear and smooth. The ideal resolution is 640*480.
+
 ###DepthCamera
 The kinect must be installed following the official [openKinect guide](https://openkinect.org/wiki/Getting_Started). 
 If you are on ubuntu or arch linux it is available through the package system: 
