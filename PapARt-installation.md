@@ -42,6 +42,12 @@ Edit the /etc/default/grub file and change the GRUB_CMDLINE_LINUX_DEFAULT line t
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash usbcore.autosuspend=-1"
 ```
 
+After save the file, update grub:
+
+```
+sudo update-grub
+```
+
 Then **test your kinect**: 
 ```
 $ freenect-glview 
