@@ -35,6 +35,13 @@ $ sudo yaourt -S aur/libfreenect  # On Arch / Manjaro
  or yaourt libfreenect # and pick package #2
 ``` 
 
+Note: if you are on ArchLinux, add this to your ..
+
+Edit the /etc/default/grub file and change the GRUB_CMDLINE_LINUX_DEFAULT line to add the usbcore.autosuspend=-1 option:
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash usbcore.autosuspend=-1"
+```
+
 Then **test your kinect**: 
 ```
 $ freenect-glview 
