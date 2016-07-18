@@ -50,10 +50,10 @@ You can create your own camera calibrations using [ProCamCalib](https://github.c
 Download ProCamCalib. ProCamCalib allows you to calibrate your camera using a printed sheet of markers and comparing distances between pixels and centimeters.
 
 #### Creating your own Camera Calibration
-You will have to print the file `/home/juliette/sketchbook/libraries/PapARt/data/procamcalib/board.svg` (A3 size).
+You will have to print the file `sketchbook/libraries/PapARt/data/procamcalib/board.svg` (A3 size).
 
 Launch ProCamCalib.
-Go to `Settings > Load...` and load the file `/home/juliette/sketchbook/libraries/PapARt/data/procamcalib/settings.pcc`.
+Go to `Settings > Load...` and load the file `sketchbook/libraries/PapARt/data/procamcalib/settings.pcc`.
 
 Click on `projector` in the left panel ; change quantity to 0 (as we just want to calibrate the camera) and press `enter` to save.
 
