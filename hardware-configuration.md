@@ -46,9 +46,23 @@ Then copy manually the exact name, copy and paste is not working.
 
 #### Set the calibration
 
-Press the `load calibration` button and select the calibration that contains your camera name. It should be in `saved/camera-XXX.yaml`. 
-
 You can create your own camera calibrations using [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+Download ProCamCalib. ProCamCalib allows you to calibrate your camera using a printed sheet of markers and comparing distances between pixels and centimeters.
+
+#### Creating your own Camera Calibration
+You will have to print the file `/home/juliette/sketchbook/libraries/PapARt/data/procamcalib/board.svg` (A3 size).
+
+Launch ProCamCalib.
+Go to `Settings > Load...` and load the file `/home/juliette/sketchbook/libraries/PapARt/data/procamcalib/settings.pcc`.
+
+Click on `projector` in the left panel ; change quantity to 0 (as we just want to calibrate the camera) and press `enter` to save.
+
+In the left panel, go to `Cameras > CameraX` where X is the number of your camera. Select `OpenCV` as a `FrameGrabber`.
+
+
+#### Using an existing Camera Calibration
+
+Press the `load calibration` button and select the calibration that contains your camera name. It should be in `saved/camera-XXX.yaml`. 
 
 Test your camera with the `Test the camera` button. 
 
