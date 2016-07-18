@@ -54,6 +54,9 @@ Then **test your kinect**:
 ```
 $ freenect-glview 
 ```
+
+**Important**: you should test depth and color camera at the same time ie you see both of the video feeds.
+
 ###Projector
 The projector is a screen and it should also be instantly working.
 Start your projector to check if it's working properly. It is correctly set if you can see your screen for example.
