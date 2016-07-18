@@ -15,13 +15,25 @@ To set your camera, launch the sketch: `ContributedLibraries/Papart/calib/PCConf
 ### Screenshot of PCConfiguration
 ![](https://github.com/potioc/Papart-examples/blob/master/calibration.jpg)
 
+### Projector
 
-#### Set up your camera: 
+All projectors are supported, however your projection needs to be calibrated with [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
+
+Press the `Load Calibration` button and select your projector, which will be in `saved/projection-xxx.yaml`. 
+
+#### Camera
 
 ##### Linux
-* OpenCV: camera number. If the camera is located at `/dev/video0`, it will be camera `0`.
-* Processing: camera name. If the camera is located at `/dev/video0`, it will be camera `/dev/video0`.
-* OpenKinect, FlyCapture, Kinect2*: camera number. If only one camera is plugged it should be `0`.
+Choose any of the drivers below in the `video input type` column (OpenCV recommended) and click on the corresponding button on the left.
+Then fill the input field with the appropriate text (in bold below).
+
+* OpenCV: camera number. If the camera is located at `/dev/video0`, it will be camera **`0`**.
+* Processing: camera name. If the camera is located at `/dev/video0`, it will be camera **`/dev/video0`**.
+* OpenKinect, FlyCapture, Kinect2*: camera number. If only one camera is plugged it should be __`0`__.
+
+Click on the **`Test the camera`** button: a popup displaying the video input should appear.
+Press **escape** to close the window.
 
 ##### Windows
 
@@ -34,7 +46,9 @@ Then copy manually the exact name, copy and paste is not working.
 
 #### Set the calibration
 
-Press the `load calibration` button and select the calibration you want to use. It should be in `saved/camera-XXX.yaml`. You can create your own camera calibrations using [ProCamCalib](https://github.com/bytedeco/procamcalib). 
+Press the `load calibration` button and select the calibration that contains your camera name. It should be in `saved/camera-XXX.yaml`. 
+
+You can create your own camera calibrations using [ProCamCalib](https://github.com/bytedeco/procamcalib). 
 
 Test your camera with the `Test the camera` button. 
 
@@ -48,13 +62,6 @@ You can select your depth camera in `calibration/PCConfiguration`.
 
 Please select the Kinect360, if only one is plugged set the number to `0`. We consider all the Kinect to 
 be the same, so there is no button to load the calibration. 
-
-### Projector
-
-All projectors are supported, however your projection needs to be calibrated with [ProCamCalib](https://github.com/bytedeco/procamcalib). 
-Once calibrated, you can set the calibration with: `calibration/PCConfiguration`
-
-Press the `Load Calibration` button and select your projector, which will be in `saved/projection-xxx.yaml`. 
 
 ### Calibration
 
