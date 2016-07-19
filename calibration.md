@@ -22,11 +22,6 @@ You must use the [PlaneSetCalibration](https://github.com/potioc/Papart-examples
 
 Once you have saved your calibration, you can test your kinect calibration with the [TouchScreen](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/TouchScreen) example. 
 
-### TouchScreen example. 
-
-
-### TouchProjection example. 
-
 ## ProCamKinect
 
 Launch the [TouchAR](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect/TouchAR) example and then press `c` to start the calibration process. Your screen will go black, and the projector will show 
