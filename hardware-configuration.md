@@ -46,10 +46,10 @@ Then copy manually the exact name, copy and paste is not working.
 
 #### Set the calibration
 
+#### Creating your own Camera Calibration
 You can create your own camera calibrations using [ProCamCalib](https://github.com/bytedeco/procamcalib). 
 Download ProCamCalib. ProCamCalib allows you to calibrate your camera using a printed sheet of markers and comparing distances between pixels and centimeters.
 
-#### Creating your own Camera Calibration
 You will have to print the file `sketchbook/libraries/PapARt/data/procamcalib/board.svg` (A3 size).
 
 Launch ProCamCalib.
