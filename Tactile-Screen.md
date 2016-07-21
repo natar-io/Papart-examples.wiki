@@ -1,3 +1,14 @@
 # How to build your tactile screen?
 
-Some text.
+##Hardware requirements
+
+You will need a computer screen or a vertical surface (wall...) ; and a full papart hardware (camera, projector, kinect).
+You will also need to print in A3 format the following file: `sketchbook/libraries/PapARt/data/markers/big-calib.svg`.
+
+##Application used
+
+You will work with the [PlaneSetCalibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/PlaneSetCalibration) example. Please see its documentation for further information.
+
+##Let's go!
+
+Put your screen in front of your papart harware. Set the camera, kinect and projector to face the screen.
