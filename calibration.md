@@ -35,7 +35,8 @@ only its four corners.
 
 ### 1. Set the corners of the projection using mouse and arrows.
 
-### 2. Place the calibration board (`big-calib.svg`). 
+### 2. Place the calibration board 
+(`big-calib.svg`). 
 
 ### 3. Take 3 ~ 6 poses with the 'a' key. 
 
