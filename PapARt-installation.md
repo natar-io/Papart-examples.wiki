@@ -63,6 +63,14 @@ Start your projector to check if it's working properly. We recommand to set your
 
 **Important**: The resolution used by the projector should be the one set in the calibration file => go see step 2.
 
+**Important**: if you are using a computer screen and a projector, please note that the Processing applications can be launched only on projector by modifying this line in the `settings()` method:
+
+```
+fullScreen(P3D, 2);
+```
+
+if the projector is set as a second screen.
+
 ## Processing installation
 
 Download our custom Processing version [here](https://github.com/poqudrof/processing/releases/tag/3.1.1-mri) : [direct link](https://github.com/poqudrof/processing/releases/download/3.1.1-mri/linux64.zip). 
