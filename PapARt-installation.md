@@ -59,7 +59,7 @@ $ freenect-glview
 
 ###Projector
 The projector is a screen and it should also be instantly working.
-Start your projector to check if it's working properly. It is correctly set if you can see your screen for example.
+Start your projector to check if it's working properly. We recommand to set your projector as a **second screen** (on the right of your computer screen for example).
 
 **Important**: The resolution used by the projector should be the one set in the calibration file => go see step 2.
 
