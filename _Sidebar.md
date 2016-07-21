@@ -12,4 +12,5 @@
 - [Camera + Projector](https://github.com/potioc/Papart-examples/wiki/Hardware#c-projection-2d)
 - [Classic Papart Hardware](https://github.com/potioc/Papart-examples/wiki/Hardware#d-papart-hardware)
 
-## Title
+# HowTos
+- Build your [[Tactile Screen]]
