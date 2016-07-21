@@ -33,11 +33,12 @@ only its four corners.
 
 ![Screenshot](https://github.com/potioc/Papart-examples/blob/master/papart-examples/ProCamKinect/TouchAR/touchARCalibration.png)
 
-### 1. Set the corners of the projection using mouse and arrows.
+### 1. Press 'c', and set the corners of the projection using mouse and arrows. Press "validate" and "save" buttons.
 
 ### 2. Place the calibration board 
 (`big-calib.svg`). 
 
 ### 3. Take 3 ~ 6 poses with the 'a' key. 
+Then press the "calibrate procam" button
 
 ### 4. Test your calibration by pressing escape and replace the standard board (A3-small1.svg).
