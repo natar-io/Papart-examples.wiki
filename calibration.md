@@ -1,7 +1,10 @@
 #Step 3: PapARt calibration
 
 This guide does not cover intrinsic (optical) camera, or projector calibration, it is for extrinsic 
-purposes (relative to each other).  
+purposes (relative to each other). 
+
+**Important: if you are changing or modifying your hardware: go back step 2.
+If you are moving or reorienting the components you already have, please follow the instructions in this guide. **
 
 This guide is sorted by hardware, just like the examples. 
 
