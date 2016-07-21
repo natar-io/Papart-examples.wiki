@@ -31,12 +31,12 @@ Once you have saved your calibration, you can test your kinect calibration with 
 Launch the [TouchAR](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect/TouchAR) example and then press `c` to start the calibration process. Your screen will go black, and the projector will show 
 only its four corners. 
 
-#### Screenshot here
+![Screenshot]()
 
-### 1. Set the corners of the projection
+### 1. Set the corners of the projection using mouse and arrows.
 
-### 2. Place the calibration board. 
+### 2. Place the calibration board (`big-calib.svg`). 
 
-### 3. Take 3 ~ 6 poses. 
+### 3. Take 3 ~ 6 poses with the 'a' key. 
 
-### 4. Test your calibration
+### 4. Test your calibration by pressing escape and replace the standard board (A3-small1.svg).
