@@ -12,3 +12,6 @@ You will work with the [PlaneSetCalibration](https://github.com/potioc/Papart-ex
 ##Let's go!
 
 Put your screen in front of your papart harware. Set the camera, kinect and projector to face the screen.
+We recommand you to fix the calibration sheet `big-calib` to your screen with tape.
+
+Launch the PlaneSetCalibration on your projector (see [here](https://github.com/potioc/Papart-examples/wiki/PapARt-installation#projector) for more details).
