@@ -22,3 +22,5 @@
 - Install on Windows. 
 - Install on OSX. 
 - [future] Compile & install on raspberry PI. 
+
+- Other tracking algorithm...
