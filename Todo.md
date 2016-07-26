@@ -6,6 +6,10 @@
 - All Sketches -> External dependencies must be linked in their README. (Box2D, OSCP5, OCR etc...)
 - Mini-browsing guides can be upgraded: [proCamKinect](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect), [debug](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Debug), (depthCamera)[https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera].
 
+- Reprendre le rendu et le chargement / sauvegarde de TouchVisualization
+
+- BUG: precision 1 with KinectTouchCalibrated  not working. 
+
 ## New sketches
 
 
