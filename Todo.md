@@ -9,7 +9,7 @@
 - Reprendre le rendu et le chargement / sauvegarde de TouchVisualization
 
 - BUG: precision 1 with KinectTouchCalibrated  not working. 
-
+- Comment: [blocks](https://github.com/potioc/Papart-examples/tree/master/apps/blocks), [scanner3D](https://github.com/potioc/Papart-examples/tree/master/apps/scan3D), [greyCode](https://github.com/potioc/Papart-examples/tree/master/apps/grayCodeConfiguration)
 ## New sketches
 
 
