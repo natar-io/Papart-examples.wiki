@@ -4,7 +4,7 @@
 - Document and explain the Camera/projector [intrinsic calibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/calibration/intrinsicCalibration) sketch. 
 - The [PCConfiguration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/calibration/PCConfiguration) sketch can be a little documented on its own page.
 - All Sketches -> External dependencies must be linked in their README. (Box2D, OSCP5, OCR etc...)
-- Mini-browsing guides can be upgraded: [proCamKinect](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect), [debug](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Debug), (depthCamera)[https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera].
+- Mini-browsing guides can be upgraded: [proCamKinect](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect), [debug](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Debug), [depthCamera](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera).
 
 - Reprendre le rendu et le chargement / sauvegarde de TouchVisualization
 
