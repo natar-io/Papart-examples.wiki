@@ -1,8 +1,6 @@
 ## GitHub browsing
 
 - Test again and again the [installation guide](https://github.com/potioc/Papart-examples/wiki/PapARt-installation).
-x Document and explain the Camera/projector [intrinsic calibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/calibration/intrinsicCalibration) sketch. 
-x The [PCConfiguration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/calibration/PCConfiguration) sketch can be a little documented on its own page.
 - All Sketches -> External dependencies must be linked in their README. (Box2D, OSCP5, OCR etc...)
 - Mini-browsing guides can be upgraded: [proCamKinect](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect), [debug](https://github.com/potioc/Papart-examples/tree/master/papart-examples/Debug), [depthCamera](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera).
 
