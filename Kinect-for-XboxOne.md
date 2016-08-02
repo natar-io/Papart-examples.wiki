@@ -12,6 +12,7 @@ Please follow the guide to set the udev rules as explained in the Linux part of 
 
 ### How to use. 
 
+0. Extract an install the k22v4l and set the rules as stated above. 
 1. Plug the Kinect. 
 2. Run ./bin/k22v4l. A pop-up will appear with nothing inside, that's normal.
 3. Check the RGB stream (`/dev/video0`), with guvcview, VLC, or any Video4Linux reader. It it does not work, check the 
