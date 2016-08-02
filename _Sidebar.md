@@ -16,3 +16,4 @@
 
 # How-To
 - Build your [[Tactile Screen]]
+- Use a [[Kinect for XboxOne]]
