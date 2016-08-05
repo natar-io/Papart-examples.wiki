@@ -16,6 +16,8 @@
 
 ## New features
 
+- Mode where the camera never starts(). 
+
 - Install on Windows. 
 - Install on OSX. 
 - [future] Compile & install on raspberry PI. 
