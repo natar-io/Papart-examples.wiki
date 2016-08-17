@@ -7,7 +7,7 @@ You will also need to print in A3 format the following file: `sketchbook/librari
 
 ##Application used
 
-You will work with the [PlaneSetCalibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/PlaneSetCalibration) application. Please see its documentation for further information.
+You will work with the [PlaneSetCalibration](https://github.com/potioc/Papart-examples/tree/master/papart-examples/DepthCamera/calibration/PlaneSetCalibration) application. Please see its documentation for further information.
 
 ##Let's go!
 
