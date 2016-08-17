@@ -73,7 +73,7 @@ if the projector is set as a second screen.
 
 ## Processing installation
 
-Download our custom Processing version [here](https://github.com/poqudrof/processing/releases/tag/3.1.1-mri) : [direct link](https://github.com/poqudrof/processing/releases/download/3.1.1-mri/linux64.zip). 
+Download our custom Processing version [here](https://github.com/poqudrof/processing/releases/tag/3.1.2-papart) : [direct link](https://github.com/poqudrof/processing/releases/download/3.1.2-papart/linux.zip). 
 
 Install processing, to do so just unpack the archive to your home folder. We assume processing is installed here: `~/processing`. 
 
