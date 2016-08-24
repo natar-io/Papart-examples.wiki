@@ -7,8 +7,8 @@ An iso is a solution to handle all dependencies and installation procedures at l
 for Manjaro. Building the ISo takes some time, but will save a lot for multiplying the 
 PapARt machines. 
 
-## Guides
+## Building location
 
-This page follow the [Manjaro guide to build an iso](https://wiki.manjaro.org/index.php?title=Build_Manjaro_ISOs_with_buildiso). 
+It is currently following the version 16.8-preX branch: 
 
-
+https://github.com/poqudrof/manjaro-tools-iso-profiles
