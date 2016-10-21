@@ -9,9 +9,14 @@
 - Step 2: [Hardware Configuration](hardware-configuration)
 - Step 3: [Calibration](calibration)
 
+### PapARt Hardware
+- [Calibration technique](calibration)
+
+
 ### How-To
 - Build your [[Tactile Screen]]
 - Use a [[Kinect for XboxOne]]
+- Create a PapARt hardware: [installation](PapARt-installation), [configuration](hardware-configuration).
 
 ## Development
 
