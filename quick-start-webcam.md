@@ -16,7 +16,7 @@
 
 ## Trying the examples. 
 
-1. Go in the examples: Contributed Libraries -> PapaAR -> papartExamples -> Camera -> SeeThroughOnePaper
+1. Go in the examples: Contributed Libraries -> PapaARt -> papart-examples -> Camera -> SeeThroughOnePaper
 2. Print the [default tag sheet](https://raw.githubusercontent.com/poqudrof/PapARt/master/papart/data/markers/A3-small1.svg). Printing with [inkscape](https://inkscape.org/fr/) provides best results. If you cannot print in A3, print A4, it is OK for simple use. 
 3. Run the example, and point the camera to the markers. 
 
@@ -26,4 +26,4 @@ Awesome, try out the examples and calibrate your camera for better results.
 
 ## Oops something bad happended... 
 
-Post about in the [issue tracker](https://github.com/poqudrof/PapAR/issues/new) with the error messages. 
+Post about in the [issue tracker](https://github.com/poqudrof/Papart-examples/issues/new) with the error messages. 
