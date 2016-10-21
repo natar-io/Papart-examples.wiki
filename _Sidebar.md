@@ -10,7 +10,7 @@
 - Step 3: [Calibration](calibration)
 
 ### PapARt Hardware
-- [Calibration technique](calibration)
+- [Calibration technique](Hardware v2 calibration)
 
 
 ### How-To
