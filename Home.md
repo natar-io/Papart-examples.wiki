@@ -7,5 +7,3 @@ To make it work, you need the Papart library for debug (available soon) that wor
 
 
 ##How to install and launch the PapARt hardware? [go here!](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
-
-##Want to see more examples and possibilities? [go there!](https://github.com/potioc/Papart-examples)
