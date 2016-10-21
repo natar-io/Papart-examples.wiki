@@ -4,8 +4,6 @@
 * [Processing 3](https://processing.org/download/) installed, the latest version. Current version 3.2.1.  
 * Install PapARt from the Processing IDE. 
 
-> You can also watch the [how to install video](https://www.youtube.com/watch?v=-DIPAFP2MdQ&feature=youtu.be) 
-
 ## Testing the library.
 
 1. Start Processing. Plug the camera. 
