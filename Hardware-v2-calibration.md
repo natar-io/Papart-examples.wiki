@@ -1,7 +1,7 @@
 This guide does not cover intrinsic (optical) camera, or projector calibration, it is for extrinsic 
 purposes (relative to each other). 
 
-__Important: if you are changing or modifying your hardware: go back step 2.__
+__Important: if you are changing or modifying your hardware: go back [installation step](PapARt-installation)__
 
 __If you are moving or reorienting the components you already have, please follow the instructions in this guide.__
 
