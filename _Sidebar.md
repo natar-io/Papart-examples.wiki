@@ -1,14 +1,15 @@
-# [Home](https://github.com/potioc/Papart-examples/wiki)
+## [Home](https://github.com/potioc/Papart-examples/wiki)
 
 
 ### [Quick start](quick start webcam) with a webcam.
 
+
 ### Full installation Guide (Projector / Camera / DepthCamera)
 - Step 1: [Papart Installation](PapARt-installation)
-- Step 2: [Hardware Configuration](https://github.com/potioc/Papart-examples/wiki/hardware-configuration)
-- Step 3: [Calibration](https://github.com/potioc/Papart-examples/wiki/calibration)
+- Step 2: [Hardware Configuration](hardware-configuration)
+- Step 3: [Calibration](calibration)
 
-# How-To
+### How-To
 - Build your [[Tactile Screen]]
 - Use a [[Kinect for XboxOne]]
 
