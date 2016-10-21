@@ -1,5 +1,3 @@
-#Step 3: PapARt calibration
-
 This guide does not cover intrinsic (optical) camera, or projector calibration, it is for extrinsic 
 purposes (relative to each other). 
 
