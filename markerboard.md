@@ -22,6 +22,7 @@ If you include the marker `BchThin_0490.png` you will have to:
 1. Select it in Inkscape.
 2. in the Menu select Object -> Object properties. 
 3. Set the ID to `marker490` exactly.
+4. Press the `Define` button, to save your modification. 
 
 #### Testing
 
@@ -31,6 +32,12 @@ format should work but they are not tested. Save it inside your sketch, usually 
 Print your markerboard. Beware of the file format, if the document is in A4, print in A4 so that sizes are good.
 
 Test in your sketch. 
+
+#### Something is wrong ? 
+
+Please check the SVG in the examples like in [SolarSystem](https://github.com/poqudrof/Papart-examples/tree/master/apps/SolarSystem). Be sure that your annotation are saved and correct. 
+
+Still not sure ? Create an [issue](https://github.com/poqudrof/Papart-examples/issues) and let's discuss about it.
 
 ### Images as markerboard
 
