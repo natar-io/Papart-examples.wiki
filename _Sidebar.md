@@ -1,7 +1,7 @@
 ## [Home](https://github.com/potioc/Papart-examples/wiki)
 
 ### [Quick start](quick start webcam) with a webcam.
-[Create your markerboard](markerboard svg)
+[Create your markerboard](markerboard)
 
 ### Webcam
 In progress...
