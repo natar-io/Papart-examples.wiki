@@ -2,6 +2,12 @@
 
 PapARt stands for PAPer Augmented Reality Toolkit. 
 
+## Quick start links
+
+### How to install and launch the PapARt hardware? [go here!](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
+
+### Install the library and the dependencies: [[quick start webcam]].
+
 ## Requirements
 
 PapARt should work on any computer using Linux, Windows or OSX. There are no formal requirements for the library to work. However if you want to use the full library you must have specific hardware. Here is how it works: 
@@ -28,4 +34,3 @@ You have a projector and a depth camera, and eventually a third camera for track
 
 The calibration is made with [TouchAR](https://github.com/poqudrof/Papart-examples/tree/realsense/papart-examples/ProCamKinect/TouchAR). 
 
-## How to install and launch the PapARt hardware? [go here!](https://github.com/potioc/Papart-examples/wiki/PapARt-installation)
