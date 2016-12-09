@@ -2,7 +2,7 @@
 
 * A webcam, or Kinect Xbox 360, or Point Grey Camera. 
 * [Processing 3](https://processing.org/download/) installed, the latest version. Current version 3.2.1.  
-* Install PapARt from the Processing IDE. 
+* PapARt and its dependencies installed. 
 
 ## Testing the library.
 
