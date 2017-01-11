@@ -34,3 +34,6 @@ You have a projector and a depth camera, and eventually a third camera for track
 
 The calibration is made with [TouchAR](https://github.com/poqudrof/Papart-examples/tree/realsense/papart-examples/ProCamKinect/TouchAR). 
 
+## going further 
+
+The generated documentation is there: [javadoc](http://jiii.fr/papart/papart/javadoc/) and the repository for the [Papart project](https://github.com/poqudrof/Papart)
