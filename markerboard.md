@@ -4,7 +4,7 @@
 
 Most of the example sketch uses a "default" markerboard, loaded like this: 
 ``` java 
- loadMarkerBoard(Papart.markerFolder + "A3-small1.svg", 297, 210);
+ loadMarkerBoard(Papart.markerFolder + "A4-default.svg", 297, 210);
 ```
 
 You can load a custom markerboard like in the [SolarSystem](https://github.com/poqudrof/Papart-examples/tree/master/apps/SolarSystem) application. These markerboard are created in [Inkscape](https://inkscape.org/en/), please install it if you don't have it. 
