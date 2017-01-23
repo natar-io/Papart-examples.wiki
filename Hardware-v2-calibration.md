@@ -6,7 +6,7 @@ __Important: if you are changing or modifying your hardware: go back [installati
 __If you are moving or reorienting the components you already have, please follow the instructions in this guide.__
 
 
-Launch the [TouchAR](https://github.com/potioc/Papart-examples/tree/master/papart-examples/ProCamKinect/TouchAR) example and then press `c` to start the calibration process. Your screen will go black, and the projector will show 
+Launch the [Calibration/ProCamKinectCalib](https://github.com/poqudrof/Papart-examples/tree/master/papart-examples/calibration/ProCamKinectCalib) example and then press `c` to start the calibration process. Your screen will go black, and the projector will show 
 only its four corners. 
 
 ![Screenshot](https://github.com/potioc/Papart-examples/blob/master/papart-examples/calibration/ProCamKinectCalib/touchARCalibration.png)
