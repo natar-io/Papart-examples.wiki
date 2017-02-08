@@ -1,5 +1,4 @@
-#Step 1: PapART installation
-# Linux guide. 
+#Step 1: PapARt installation
 
 ## Hardware requirements
 
