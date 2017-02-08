@@ -1,4 +1,4 @@
-#Step 2: Hardware Configuration
+#Step 2: Camera Configuration
 ## Create your own PapARt Hardware
 If you are here, you have successfully tested each component of your PapARt machine and installed the proper libraries!
 
