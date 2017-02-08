@@ -52,7 +52,7 @@ $ freenect-glview
 
 #### RealSense
 
-We use the open source drivers from Intel, follow their installation guide: [librealsense](https://github.com/IntelRealSense/librealsense)
+We use the open source drivers from Intel, follow their installation guide: [librealsense](https://github.com/IntelRealSense/librealsense).
 
 ###Projector
 The projector is a screen and it should also be instantly working.
