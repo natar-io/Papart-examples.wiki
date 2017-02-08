@@ -1,23 +1,12 @@
 #Step 1: Hardware + software installation
 
-## Hardware requirements
-
-In this guide we use specific hardware: 
-
-- Microsoft Kinect Xbox 360.
-- Sony Playstation Eye. 
-- ASUS B1MR
-
-We guess that you have linux installed, a recent computer with graphics driver working. 
-
-If you don't have this specific hardware, you can do all the steps and then follow the [[hardware creation]] page. 
-
 ## Hardware installation
 First of all, you have to check if every component is working properly.
 
 ###Camera
-The webcam should be working out of the box. Once it is properly plugged in, you must **test your camera**: to do this you can use `VLC` or `guvcview`. 
 
+#### Linux
+The webcam should be working out of the box. Once it is properly plugged in, you must **test your camera**: to do this you can use `VLC` or `guvcview`. 
 ```
 $ vlc v4l2:///dev/video0
 or 
@@ -25,7 +14,12 @@ $ guvcview --device=/dev/video0 --resolution=640x480
 ```
 The camera is working properly if the image is clear and smooth. The ideal resolution is 640*480.
 
-###DepthCamera
+#### Windows
+If the camera works in any program, it will work with the "Processing" video input.
+
+### DepthCamera
+
+#### Kinect 
 The kinect must be installed following the official [openKinect guide](https://openkinect.org/wiki/Getting_Started). 
 If you are on ubuntu or arch linux it is available through the package system: 
 
@@ -56,6 +50,10 @@ $ freenect-glview
 
 **Important**: you should test depth and color camera at the same time ie you see both of the video feeds.
 
+#### RealSense
+
+We use the open source drivers from Intel, follow their installation guide: [librealsense](https://github.com/IntelRealSense/librealsense)
+
 ###Projector
 The projector is a screen and it should also be instantly working.
 Start your projector to check if it's working properly. We recommand to set your projector as a **second screen** (on the right of your computer screen for example).
@@ -72,8 +70,7 @@ if the projector is set as a second screen.
 
 ## Processing installation
 
-Download our custom Processing version [here](https://github.com/poqudrof/processing/releases/tag/3.1.2-papart) : [direct link](https://github.com/poqudrof/processing/releases/download/3.1.2-papart/linux.zip). 
-
+Download vanilla Processing, from [Processing.org](https://processing.org/download/). The current version for PapARt is 3.2.3 (the next ones should also work). 
 Install processing, to do so just unpack the archive to your home folder. We assume processing is installed here: `~/processing`. 
 
 Test Processing: 
