@@ -1,4 +1,4 @@
-#Step 1: PapARt installation
+#Step 1: Hardware + software installation
 
 ## Hardware requirements
 
