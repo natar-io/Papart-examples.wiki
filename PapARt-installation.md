@@ -91,9 +91,7 @@ Launch Processing, in the menu `Sketch`  select **import library** > **add libra
 
 In addition to these libraries you must install [manually](https://github.com/processing/processing/wiki/How-to-Install-a-Contributed-Library): 
 
-* OpenCV: [linux.zip](http://jiii.fr/papart/libraries/javacv-linux-x86_64.zip)
-* [Utility-libraries.zip](http://jiii.fr/papart/libraries/libs.tgz), which includes: [toxiclibs](http://toxiclibs.org/), [skatolo](https://github.com/poqudrof/Skatolo), [guiModes](https://github.com/poqudrof/guiModes), [reflections](https://github.com/ronmamo/reflections), [ProcessingTUIO](https://github.com/poqudrof/ProcessingTUIO). 
-* [PapARt.tgz](http://jiii.fr/papart/libraries/papart/PapARt-16-07-04-17-51.tgz)
+Install the libraries from the [main page](https://github.com/poqudrof/Papart-examples/)
 
 ## Testing
 
@@ -105,10 +103,3 @@ and apps. They are listed in this [dedicated github repository](https://github.c
 ## Next
 Go to [step 2](https://github.com/potioc/Papart-examples/wiki/hardware-configuration) to configure your hardware!
 
-# Windows 
-
-Not supported in this tutorial. 
-
-# MacOS
-
-Not supported in this tutorial. 
