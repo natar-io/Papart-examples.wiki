@@ -1,6 +1,4 @@
-### Definitions
-
-PapARt stands for PAPer Augmented Reality Toolkit. 
+#### Paper Augmented Reality Toolkit. 
 
 ## Quick start links
 
