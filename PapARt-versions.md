@@ -1,0 +1,2 @@
+[PapARt library](http://jiii.fr/papart/libraries/PapARt-default.tgz),
+ or [Library with examples](http://jiii.fr/papart/libraries/PapARt-withExamples.tgz), or a special version for  [Kinect](http://jiii.fr/papart/libraries/PapARt-kinect.tgz), [RealSense](http://jiii.fr/papart/libraries/PapARt-realsense.tgz), [PapartHardware2](http://jiii.fr/papart/libraries/PapARt-hardware2.tgz), and [PapartHardware3](http://jiii.fr/papart/libraries/PapARt-hardware3.tgz).
