@@ -2,7 +2,9 @@
 
 ## Calibration with PapARt
 
-To come... 
+Application for intrinsic calibration: 
+
+https://github.com/poqudrof/Papart-examples/tree/master/papart-examples/calibration/IntrinsicCalibration
 
 ## ProcamCalib
 
