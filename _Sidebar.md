@@ -1,15 +1,11 @@
 ## [Home](https://github.com/potioc/Papart-examples/wiki)
 
-### [Quick start](quick start webcam) with a webcam.
-[Create your markerboard](markerboard)
+## Webcam
+* [Quick start](quick start webcam) with a webcam.
+* [Create your markerboard](create a markerboard)
 
-### Webcam
-In progress...
-### Depth Camera
-In progress...
+## Depth Camera
 [Touch calibration](DepthCamOnly-touch)
-### Projector
-In progress...
 
 ### PapARt Hardware
 - [Calibration technique](Hardware v2 calibration)
