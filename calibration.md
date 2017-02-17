@@ -1,5 +1,3 @@
-# Calibration is not described yet.
-
 ## Calibration with PapARt
 
 Application for intrinsic calibration: 
