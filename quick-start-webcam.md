@@ -9,7 +9,7 @@
 1. Start Processing. Plug the camera. 
 2. File -> Examples  (Ctrl-Shift-o) . 
 3. Contributed Libraries -> PapaARt -> PapartCalibration -> PCConfiguration
-4. Default configuration is this Camera -> InputType OpenCV,  camera number 0. Hit test the camera, if you see the video feed you can click on "save as default". If you cannot see the video feed see the [[camera guide]] to choose the correct parameters. 
+4. Default configuration is this Camera -> InputType OpenCV,  camera number 0. Hit test the camera, if you see the video feed you can click on "save as default". If you cannot see the video feed see the [[hardware-configuration]] to choose the correct parameters. 
 5. Close the sketch 
 
 ## Trying the examples. 
