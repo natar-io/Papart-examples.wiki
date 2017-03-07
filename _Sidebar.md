@@ -5,8 +5,8 @@
 * [Create your markerboard](create a markerboard)
 
 ## Depth Camera
-[Quick start with a Kinect](Kinect quick start)
-[Touch calibration](DepthCamOnly-touch)
+* [Quick start with a Kinect](Kinect quick start)
+* [Touch calibration](DepthCamOnly-touch)
 
 ### PapARt Hardware
 - [Calibration technique](Hardware v2 calibration)
