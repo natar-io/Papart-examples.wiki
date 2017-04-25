@@ -1,7 +1,7 @@
 ## [Home](https://github.com/potioc/Papart-examples/wiki)
 
 ## Webcam
-* [Quick start webcam](Quick-start) with a webcam.
+* [Quick start webcam](Quick-start-webcam) with a webcam.
 * [Create your markerboard](create-a-markerboard)
 
 ## Depth Camera
