@@ -1,15 +1,15 @@
 ## [Home](https://github.com/potioc/Papart-examples/wiki)
 
 ## Webcam
-* [Quick start webcam](Quick_start) with a webcam.
-* [Create your markerboard](create_a_markerboard)
+* [Quick start webcam](Quick-start) with a webcam.
+* [Create your markerboard](create-a-markerboard)
 
 ## Depth Camera
-* [Quick start with a Kinect](Kinect_quick_start)
+* [Quick start with a Kinect](Kinect-quick-start)
 * [Touch calibration](DepthCamOnly-touch)
 
 ### PapARt Hardware
-- [Calibration technique](Hardware_v2_calibration)
+- [Calibration technique](Hardware-v2-calibration)
 
 ### How-To
 - Build your [[Tactile Screen]]
